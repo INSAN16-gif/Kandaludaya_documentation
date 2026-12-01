@@ -16,14 +16,14 @@
         "Start of Sports Competitions, plus Short Film Contest and Dance Cinematography"
       ],
       photos: [
-        { type: "image", src: "images/day1-parade-2.jpg", caption: "Day 1 — Parade Assembly" },
-        { type: "image", src: "images/day1-parade-1.jpg", caption: "Day 1 — Parade Assembly" },
-        { type: "image", src: "images/day1-kagkuyog-1.jpg", caption: "Day 1 — Kagkuyog sa Lalan" },
-        { type: "image", src: "images/day1-kagkuyog-2.jpg", caption: "Day 1 — Kagkuyog sa Lalan" },
-        { type: "image", src: "images/day1-short-films.jpg", caption: "Day 1 — Short Films" },
-{ type: "video", src: "images/day1-banner.mp4", poster: "images/day1-banner.jpg", caption: "Day 1 — Banner Competition" },
-        { type: "image", src: "images/day1-sports.jpg", caption: "Day 1 — Sports" },
-        { type: "image", src: "images/day1-cartoon.jpg", caption: "Day 1 — CARTOON" }
+        { type: "image", src: "day1-parade-2.jpg", caption: "Day 1 — Parade Assembly" },
+        { type: "image", src: "day1-parade-1.jpg", caption: "Day 1 — Parade Assembly" },
+        { type: "image", src: "day1-kagkuyog-1.jpg", caption: "Day 1 — Kagkuyog sa Lalan" },
+        { type: "image", src: "day1-kagkuyog-2.jpg", caption: "Day 1 — Kagkuyog sa Lalan" },
+        { type: "image", src: "day1-short-films.jpg", caption: "Day 1 — Short Films" },
+{ type: "video", src: "day1-banner.mp4", poster: "images/day1-banner.jpg", caption: "Day 1 — Banner Competition" },
+        { type: "image", src: "day1-sports.jpg", caption: "Day 1 — Sports" },
+        { type: "image", src: "day1-cartoon.jpg", caption: "Day 1 — CARTOON" }
       ]
     },
     {
