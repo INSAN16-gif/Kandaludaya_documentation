@@ -216,17 +216,21 @@
     }, 260);
   }
 
-  function renderThumbMedia(item) {
+    function renderThumbMedia(item) {
     const isVideo = item.type === "video";
     if (isVideo) {
       const posterAttr = item.poster ? ` poster="${escapeHtml(item.poster)}"` : "";
+      const bgStyle = item.poster
+        ? ` style="background-image: url('${escapeHtml(item.poster)}'); background-size: cover; background-position: center;"`
+        : "";
       return `
-        <video src="${escapeHtml(item.src)}"${posterAttr} muted playsinline preload="metadata"></video>
+        <video src="${escapeHtml(item.src)}"${posterAttr}${bgStyle} muted playsinline preload="auto"></video>
         <span class="kda-video-tag">VIDEO</span>
       `;
     }
     return `<img src="${escapeHtml(item.src)}" alt="${escapeHtml(item.caption)}" loading="lazy" />`;
   }
+
 
   function renderDayDetailView() {
     const day = KANDALUDAYA_DAYS.find(function (d) {
