@@ -6,9 +6,7 @@
       date: "October 19, 2026 (Monday)",
       subtitle: "Parade, Opening & Sports Start",
       summary:
-        // Day 1 summary:
-"In Day 1 of Kandaludaya 2026, I joined the parade where all teams had to assemble at Cotabato Plaza by 5:00 AM, which was super early since I'm coming from Sultan Kudarat. After the assembly, we did the parade (Kagkuyog sa Lalan), and then after a bunch of events passed—around the afternoon, I think—we watched the short film competition at the CSU gymnasium. An unexpected brownout hit out of nowhere, so I ended up drawing a cartoon about it as part of my duty with the student publication, The Torch."
-,
+        "In Day 1 of Kandaludaya 2026, I joined the parade where all teams had to assemble at Cotabato Plaza by 5:00 AM, which was super early since I'm coming from Sultan Kudarat. After the assembly, we did the parade (Kagkuyog sa Lalan), and then after a bunch of events passed—around the afternoon, I think—we watched the short film competition at the CSU gymnasium. An unexpected brownout hit out of nowhere, so I ended up drawing a cartoon about it as part of my duty with the student publication, The Torch.",
       activities: [
         "Parade Assembly at City Plaza & Kagkuyog Sa Lalan Parade to CSU Sports Complex",
         "Saludo Competition and Banner Competition",
@@ -16,14 +14,14 @@
         "Start of Sports Competitions, plus Short Film Contest and Dance Cinematography"
       ],
       photos: [
-        { type: "image", src: "day1-parade-2.jpg", caption: "Day 1 — Parade Assembly" },
-        { type: "image", src: "day1-parade-1.jpg", caption: "Day 1 — Parade Assembly" },
         { type: "image", src: "day1-kagkuyog-1.jpg", caption: "Day 1 — Kagkuyog sa Lalan" },
         { type: "image", src: "day1-kagkuyog-2.jpg", caption: "Day 1 — Kagkuyog sa Lalan" },
         { type: "image", src: "day1-short-films.jpg", caption: "Day 1 — Short Films" },
-{ type: "video", src: "day1-banner.mp4", poster: "images/day1-banner.jpg", caption: "Day 1 — Banner Competition" },
+        { type: "video", src: "day1-banner.mp4", poster: "day1-banner.jpg", caption: "Day 1 — Banner Competition" },
         { type: "image", src: "day1-sports.jpg", caption: "Day 1 — Sports" },
-        { type: "image", src: "day1-cartoon.jpg", caption: "Day 1 — CARTOON" }
+        { type: "image", src: "day1-cartoon.jpg", caption: "Day 1 — CARTOON" },
+        { type: "image", src: "day1-parade-1.jpg", caption: "Day 1 — Parade Assembly" },
+        { type: "image", src: "day1-parade-2.jpg", caption: "Day 1 — Parade Assembly" }
       ]
     },
     {
@@ -32,13 +30,7 @@
       date: "October 20, 2026 (Tuesday)",
       subtitle: "Sports & Literary Competitions",
       summary:
-// Day 2 summary:
-"In Day 2 of Kandaludaya 2026, I didn't really do much since I'm not into debates and stuff like that. Plus, those events were at the AVR, which isn't that big and got super crowded, so I just made a cartoon referencing Day 1—specifically about putok or underarm odor (amoy sa kili-kili).",
-        
-        
-
-
-        
+        "In Day 2 of Kandaludaya 2026, I didn't really do much since I'm not into debates and stuff like that. Plus, those events were at the AVR, which isn't that big and got super crowded, so I just made a cartoon referencing Day 1—specifically about putok or underarm odor (amoy sa kili-kili).",
       activities: [
         "Continuation of Sports Competitions at CSU Sports Complex and CSU LIGHTS Gymnasium",
         "Extemporaneous Speech and Dagliang Talumpati",
@@ -46,7 +38,7 @@
         "Story Telling, Pagkukuwento, and Quiz Bowl"
       ],
       photos: [
-        { type: "image", src: "images/day2-cartoon.jpg", caption: "Day 2 — CARTOON" }
+        { type: "image", src: "day2-cartoon.jpg", caption: "Day 2 — CARTOON" }
       ]
     },
     {
@@ -55,8 +47,7 @@
       date: "October 21, 2026 (Wednesday)",
       subtitle: "Islamic, Visual Arts & Music",
       summary:
-// Day 3 summary:
-"In Day 3 of Kandaludaya 2026, I didn't join any competitions myself, but as a student journalist, I'm still obliged to observe what's going on around campus. Because of that, I went around to check out the visual arts contests, ongoing sports, and other events to see how everyone was doing—especially since art is my main thing.",
+        "In Day 3 of Kandaludaya 2026, I didn't join any competitions myself, but as a student journalist, I'm still obliged to observe what's happening around campus. Because of that, I went around to check out the visual arts contests, ongoing sports, and other events to see how everyone was doing—especially since art is my main thing.",
       activities: [
         "Continuation of Sports Competitions at CSU Sports Complex",
         "Islamic Competitions: Qur'an Reading, Islamic Quiz Bowl, Calling of Azan, Khutbah, and Arabic Singing",
@@ -64,11 +55,11 @@
         "Musical Competitions: Vocal Solo (Kundiman), Vocal Duet (OPM), Pop Solo (OPM), and Classical Guitar"
       ],
       photos: [
-        { type: "image", src: "images/day3-arts-1.jpg", caption: "Day 3 — Visual Arts & Poster Making" },
-        { type: "image", src: "images/day3-arts-2.jpg", caption: "Day 3 — Visual Arts & Poster Making" },
-        { type: "image", src: "images/day3-music-1.jpg", caption: "Day 3 — Musical Performance" },
-        { type: "image", src: "images/day3-music-2.jpg", caption: "Day 3 — Musical Performance" },
-        { type: "image", src: "images/day3-sports.jpg", caption: "Day 3 — Sports" }
+        { type: "image", src: "day3-arts-1.jpg", caption: "Day 3 — Visual Arts & Poster Making" },
+        { type: "image", src: "day3-arts-2.jpg", caption: "Day 3 — Visual Arts & Poster Making" },
+        { type: "image", src: "day3-music-1.jpg", caption: "Day 3 — Musical Performance" },
+        { type: "image", src: "day3-music-2.jpg", caption: "Day 3 — Musical Performance" },
+        { type: "image", src: "day3-sports.jpg", caption: "Day 3 — Sports" }
       ]
     },
     {
@@ -77,19 +68,18 @@
       date: "October 22, 2026 (Thursday)",
       subtitle: "Debate & Dance Competitions",
       summary:
-// Day 4 summary:
-"In Day 4 of Kandaludaya 2026, I watched an esports match to support my friend, checked out the contemporary dance performance, and also made another cartoon—this time about students treating an actual suggestion box like a garbage bin instead of using a real trash bin.",
+        "In Day 4 of Kandaludaya 2026, I watched an esports match to support my friend, checked out the contemporary dance performance, and also made another cartoon—this time about students treating an actual suggestion box like a garbage bin instead of using a real trash bin.",
       activities: [
         "Continuation of Sports Competitions at CSU Sports Complex",
         "Debate Competition at the AVR",
         "Dance Competitions at CSU LIGHTS Gym: Street Dance (Hip-Hop), Contemporary Dance, and Dance Sports"
       ],
       photos: [
-        { type: "image", src: "images/day4-duty.jpg", caption: "Day 4 — Duty" },
-        { type: "image", src: "images/day4-dance.jpg", caption: "Day 4 — Contemporary Dance" },
-        { type: "image", src: "images/day4-esports-1.jpg", caption: "Day 4 — E-Sports" },
-        { type: "image", src: "images/day4-esports-2.jpg", caption: "Day 4 — E-Sports" },
-        { type: "image", src: "images/day4-extra.jpg", caption: "Day 4 — Highlight" }
+        { type: "image", src: "day4-duty.jpg", caption: "Day 4 — Duty" },
+        { type: "image", src: "day4-dance.jpg", caption: "Day 4 — Contemporary Dance" },
+        { type: "image", src: "day4-esports-1.jpg", caption: "Day 4 — E-Sports" },
+        { type: "image", src: "day4-esports-2.jpg", caption: "Day 4 — E-Sports" },
+        { type: "image", src: "day4-extra.jpg", caption: "Day 4 — Highlight" }
       ]
     },
     {
@@ -98,18 +88,16 @@
       date: "October 23, 2026 (Friday)",
       subtitle: "Championships, Theatre & Coronation",
       summary:
-// Day 5 summary:
-"In Day 5 of Kandaludaya 2026, I went in the afternoon right as coronation prep was kicking off and saw a crazy long line of students waiting to get into the gym—which was kind of funny because most of them didn't even know they weren't gonna make it inside. Then during coronation night, Mr. CETC and Ms. CETC took home Mr. and Ms. Kandaludaya 2026, which got me super hyped because both winners came from my department!"
-,
+        "In Day 5 of Kandaludaya 2026, I went in the afternoon right as coronation prep was kicking off and saw a crazy long line of students waiting to get into the gym—which was kind of funny because most of them didn't even know they weren't gonna make it inside. Then during coronation night, Mr. CETC and Ms. CETC took home Mr. and Ms. Kandaludaya 2026, which got me super hyped because both winners came from my department!",
       activities: [
         "Championship Games of All Events at CSU Sports Complex",
         "Performing Arts: Radio Drama, Short and Sweet Play (Dialogue & Musical)",
         "Coronation Night for Mr. & Ms. CotSU 2026 at CSU LIGHTS Gym"
       ],
       photos: [
-        { type: "image", src: "images/day5-line.jpg", caption: "Day 5 — Long line" },
-        { type: "image", src: "images/day5-coronation-1.jpg", caption: "Day 5 — Coronation Night" },
-        { type: "image", src: "images/day5-coronation-2.jpg", caption: "Day 5 — Coronation Night" }
+        { type: "image", src: "day5-line.jpg", caption: "Day 5 — Long line" },
+        { type: "image", src: "day5-coronation-1.jpg", caption: "Day 5 — Coronation Night" },
+        { type: "image", src: "day5-coronation-2.jpg", caption: "Day 5 — Coronation Night" }
       ]
     }
   ];
