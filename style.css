@@ -1,0 +1,675 @@
+:root {
+  --bg-deep: #050811;
+  --bg-panel: #091120;
+  --bg-card: #0e1a30;
+  --text-main: #f5f7ff;
+  --text-soft: #cbd5f5;
+  --green: #22c55e;
+  --blue: #3b82f6;
+  --yellow: #facc15;
+  --purple: #a855f7;
+  --orange: #f97316;
+  --prismatic-grad: linear-gradient(
+    120deg,
+    #22c55e,
+    #3b82f6,
+    #facc15,
+    #a855f7,
+    #f97316,
+    #22c55e
+  );
+  --font-caps: "Cinzel", Georgia, serif;
+  --font-normal: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@keyframes prismaticShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(circle at 12% 14%, rgba(34, 197, 94, 0.14), transparent 44%),
+    radial-gradient(circle at 86% 16%, rgba(59, 130, 246, 0.16), transparent 46%),
+    radial-gradient(circle at 75% 85%, rgba(168, 85, 247, 0.14), transparent 50%),
+    radial-gradient(circle at 22% 88%, rgba(249, 115, 22, 0.12), transparent 50%),
+    var(--bg-deep);
+  color: var(--text-main);
+  font-family: var(--font-normal);
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Top Header */
+.kda-header {
+  width: 100%;
+  padding: 14px 20px;
+  border-bottom: 2px solid transparent;
+  background-image:
+    linear-gradient(rgba(6, 11, 22, 0.96), rgba(6, 11, 22, 0.96)),
+    var(--prismatic-grad);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  background-size: 100% 100%, 350% 350%;
+  animation: prismaticShift 7s ease infinite;
+  box-shadow: 0 6px 24px rgba(59, 130, 246, 0.18);
+}
+
+.kda-header-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.kda-pipe {
+  font-family: var(--font-caps);
+  font-size: 1.25rem;
+  font-weight: 800;
+  background: var(--prismatic-grad);
+  background-size: 350% 350%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: prismaticShift 6s ease infinite;
+}
+
+.kda-caps-title {
+  font-family: var(--font-caps);
+  font-size: clamp(1rem, 2.2vw, 1.35rem);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: var(--prismatic-grad);
+  background-size: 350% 350%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: prismaticShift 6s ease infinite;
+}
+
+.kda-byline {
+  font-family: var(--font-normal);
+  font-size: clamp(0.92rem, 1.6vw, 1.05rem);
+  font-weight: 600;
+  background: var(--prismatic-grad);
+  background-size: 350% 350%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: prismaticShift 7.5s ease infinite;
+}
+
+/* Main Container */
+.kda-main {
+  flex: 1 0 auto;
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 22px 20px 32px;
+}
+
+/* Smooth GPU-composited fade-out / fade-in for KANDALUDAYA 2026 */
+.kda-hero-title {
+  margin: 0 0 16px;
+  text-align: center;
+  font-family: var(--font-caps);
+  font-size: clamp(2rem, 5vw, 3.35rem);
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: var(--prismatic-grad);
+  background-size: 350% 350%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: prismaticShift 5.5s ease infinite;
+  filter: drop-shadow(0 0 18px rgba(59, 130, 246, 0.25));
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: opacity, transform;
+  transition: opacity 0.36s cubic-bezier(0.22, 1, 0.36, 1), transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.kda-hero-title.is-fading-out {
+  opacity: 0;
+  transform: translate3d(0, -10px, 0);
+  pointer-events: none;
+}
+
+.kda-hero-title.is-collapsed {
+  display: none;
+}
+
+/* Showcase Box */
+.kda-showcase-box {
+  width: 100%;
+  border-radius: 18px;
+  border: 2px solid transparent;
+  background-image:
+    linear-gradient(155deg, rgba(10, 18, 34, 0.97), rgba(6, 10, 20, 0.98)),
+    var(--prismatic-grad);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  background-size: 100% 100%, 350% 350%;
+  animation: prismaticShift 8s ease infinite;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.58), 0 0 24px rgba(168, 85, 247, 0.16);
+  overflow: hidden;
+  transition: padding 0.32s cubic-bezier(0.22, 1, 0.36, 1), min-height 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.kda-showcase-box.is-compact {
+  padding: 16px;
+}
+
+.kda-showcase-box.is-expanded {
+  padding: 20px;
+  min-height: 460px;
+}
+
+.kda-showcase-box.is-photo-mode {
+  padding: 18px;
+  height: 520px;
+}
+
+.kda-showcase-content {
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: opacity, transform;
+  transition: opacity 0.28s cubic-bezier(0.22, 1, 0.36, 1), transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.kda-showcase-content.is-fading-out {
+  opacity: 0;
+  transform: translate3d(0, 8px, 0);
+}
+
+/* 5 Horizontal Equal Day Boxes */
+.kda-days-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+.kda-day-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 16px 14px;
+  border-radius: 14px;
+  border: 1.5px solid transparent;
+  background-image:
+    linear-gradient(rgba(10, 20, 38, 0.94), rgba(8, 15, 28, 0.96)),
+    var(--prismatic-grad);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  background-size: 100% 100%, 350% 350%;
+  animation: prismaticShift 7s ease infinite;
+  color: var(--text-main);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease,
+    box-shadow 0.2s ease;
+}
+
+.kda-day-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(59, 130, 246, 0.25);
+}
+
+.kda-day-box.is-fading-away {
+  opacity: 0;
+  transform: scale(0.96);
+  pointer-events: none;
+}
+
+.kda-day-label {
+  font-family: var(--font-caps);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  background: var(--prismatic-grad);
+  background-size: 350% 350%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: prismaticShift 4.5s ease infinite;
+}
+
+.kda-day-subtitle {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.3;
+}
+
+.kda-day-hint {
+  font-size: 0.76rem;
+  color: var(--text-soft);
+  opacity: 0.88;
+}
+
+/* Selected Day Split Layout */
+.kda-day-detail-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 1.15fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.kda-left-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.kda-selected-day-card {
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1.5px solid transparent;
+  background-image:
+    linear-gradient(rgba(11, 21, 40, 0.95), rgba(8, 15, 29, 0.97)),
+    var(--prismatic-grad);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  background-size: 100% 100%, 350% 350%;
+  animation: prismaticShift 6.5s ease infinite, slideInLeft 0.34s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  transform: translate3d(-12px, 0, 0);
+  opacity: 0;
+}
+
+@keyframes slideInLeft {
+  to {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+.kda-selected-day-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.kda-day-date {
+  font-size: 0.8rem;
+  font-weight: 700;
+  background: var(--prismatic-grad);
+  background-size: 350% 350%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: prismaticShift 5s ease infinite;
+}
+
+.kda-back-btn {
+  align-self: flex-start;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 10px;
+  font-family: var(--font-normal);
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: #050811;
+  background: var(--prismatic-grad);
+  background-size: 300% 300%;
+  animation: prismaticShift 5s ease infinite;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(59, 130, 246, 0.28);
+  transition: transform 0.15s ease;
+}
+
+.kda-back-btn:hover {
+  transform: translateY(-1px);
+}
+
+.kda-notes-panel {
+  padding: 16px;
+  border-radius: 14px;
+  background: rgba(8, 16, 32, 0.9);
+  border: 1px solid rgba(59, 130, 246, 0.38);
+}
+
+.kda-notes-heading {
+  margin: 0 0 8px;
+  font-family: var(--font-caps);
+  font-size: 1rem;
+  letter-spacing: 0.03em;
+  background: var(--prismatic-grad);
+  background-size: 350% 350%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: prismaticShift 6s ease infinite;
+}
+
+.kda-notes-summary {
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+
+.kda-notes-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: var(--text-main);
+}
+
+/* Right Column: Matches left column height and scrolls cleanly when 5+ items */
+.kda-right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+}
+
+.kda-photos-heading {
+  margin: 0;
+  font-family: var(--font-caps);
+  font-size: 1rem;
+  background: var(--prismatic-grad);
+  background-size: 350% 350%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: prismaticShift 6s ease infinite;
+  flex-shrink: 0;
+}
+
+.kda-photos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-content: start;
+}
+
+.kda-photos-grid.is-scrollable {
+  max-height: var(--kda-gallery-max-h, 520px);
+  overflow-y: auto;
+  padding-right: 6px;
+  padding-bottom: 4px;
+}
+
+.kda-photos-grid.is-scrollable::-webkit-scrollbar {
+  width: 7px;
+}
+
+.kda-photos-grid.is-scrollable::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: var(--prismatic-grad);
+  background-size: 250% 250%;
+  animation: prismaticShift 6s ease infinite;
+}
+
+.kda-photo-thumb-btn {
+  position: relative;
+  padding: 0;
+  border: 1.5px solid rgba(168, 85, 247, 0.45);
+  border-radius: 12px;
+  background: rgba(9, 17, 34, 0.92);
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.kda-photo-thumb-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--orange);
+  box-shadow: 0 8px 20px rgba(168, 85, 247, 0.25);
+}
+
+.kda-photo-thumb-btn img,
+.kda-photo-thumb-btn video {
+  width: 100%;
+  height: 116px;
+  object-fit: cover;
+  display: block;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.kda-video-tag {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: #050811;
+  background: var(--prismatic-grad);
+  background-size: 300% 300%;
+  animation: prismaticShift 4.5s ease infinite;
+}
+
+.kda-photo-caption {
+  flex-shrink: 0;
+  padding: 7px 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--text-soft);
+  background: rgba(6, 12, 24, 0.96);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Single Media Mode inside Fixed Showcase Box */
+.kda-photo-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.kda-photo-stage-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  z-index: 3;
+}
+
+.kda-photo-counter {
+  font-size: 0.84rem;
+  font-weight: 700;
+  background: var(--prismatic-grad);
+  background-size: 350% 350%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: prismaticShift 5s ease infinite;
+}
+
+/* Frame with extra glowing left & right swipe edges */
+.kda-photo-frame-wrap {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: rgba(4, 7, 15, 0.95);
+  border: 1px solid rgba(59, 130, 246, 0.4);
+  overflow: hidden;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.kda-photo-frame-wrap::before,
+.kda-photo-frame-wrap::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 34px;
+  pointer-events: none;
+  z-index: 2;
+  transition: opacity 0.25s ease, width 0.25s ease;
+}
+
+.kda-photo-frame-wrap::before {
+  left: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(34, 197, 94, 0.42),
+    rgba(59, 130, 246, 0.22),
+    transparent
+  );
+  box-shadow: inset 10px 0 22px rgba(34, 197, 94, 0.45);
+}
+
+.kda-photo-frame-wrap::after {
+  right: 0;
+  background: linear-gradient(
+    270deg,
+    rgba(249, 115, 22, 0.42),
+    rgba(168, 85, 247, 0.24),
+    transparent
+  );
+  box-shadow: inset -10px 0 22px rgba(249, 115, 22, 0.45);
+}
+
+.kda-photo-frame-wrap.is-swiping-left::after,
+.kda-photo-frame-wrap.is-swiping-right::before {
+  width: 48px;
+  opacity: 1;
+}
+
+.kda-photo-frame-wrap img,
+.kda-photo-frame-wrap video {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  position: relative;
+  z-index: 1;
+}
+
+.kda-photo-frame-wrap video {
+  cursor: pointer;
+}
+
+.kda-tap-play-pill {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: #050811;
+  background: var(--prismatic-grad);
+  background-size: 300% 300%;
+  animation: prismaticShift 4.5s ease infinite;
+  pointer-events: none;
+  opacity: 0.94;
+}
+
+.kda-photo-stage-caption {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--text-soft);
+  text-align: center;
+}
+
+/* Footer */
+.kda-footer {
+  width: 100%;
+  padding: 16px 20px;
+  margin-top: auto;
+  border-top: 2px solid transparent;
+  background-image:
+    linear-gradient(rgba(5, 10, 20, 0.97), rgba(5, 10, 20, 0.97)),
+    var(--prismatic-grad);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  background-size: 100% 100%, 350% 350%;
+  animation: prismaticShift 7s ease infinite;
+  text-align: center;
+}
+
+.kda-footer-text {
+  margin: 0;
+  font-size: 0.86rem;
+  font-weight: 600;
+  background: var(--prismatic-grad);
+  background-size: 350% 350%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: prismaticShift 6s ease infinite;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .kda-days-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kda-day-detail-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .kda-days-row {
+    grid-template-columns: 1fr;
+  }
+
+  .kda-photos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kda-showcase-box.is-photo-mode {
+    height: 440px;
+  }
+}
